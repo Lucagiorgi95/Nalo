@@ -12,10 +12,10 @@ LINGUE = ("it", "en")
 # Etichette dei dati identificativi, per lingua.
 ETICHETTE = {
     "it": {"nome": "Nome e cognome", "email": "Email", "telefono": "Telefono", "citta": "Città",
-           "indirizzo": "Indirizzo", "data_nascita": "Data di nascita",
+           "indirizzo": "Indirizzo",
            "url_esposizione": "Pagine in cui compaiono i miei dati"},
     "en": {"nome": "Full name", "email": "Email", "telefono": "Phone", "citta": "City",
-           "indirizzo": "Address", "data_nascita": "Date of birth",
+           "indirizzo": "Address",
            "url_esposizione": "Pages where my data appear"},
 }
 

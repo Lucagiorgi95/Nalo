@@ -1,4 +1,853 @@
 {
   "versione": 1,
-  "broker": []
+  "broker": [
+    {
+      "id": "crif",
+      "nome": "CRIF S.p.A.",
+      "dominio": "crif.it",
+      "paese": "IT",
+      "categoria": "credito",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "dirprivacy@crif.com",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.crif.it/privacy-policy/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "crif.com"
+      ],
+      "limitazioni": "Sistema di informazioni creditizie: secondo il titolare i dati corretti e aggiornati si cancellano automaticamente alla scadenza dei tempi di conservazione; la cancellazione anticipata è possibile solo per dati errati, non aggiornati o trattati illecitamente. Proponi accesso (art. 15) e, se serve, rettifica. Fonte: https://www.crif.it/consumatori/sistema-informazioni-creditizie-sic/sic-cancellare-modificare-dati/",
+      "note": "Stesso indirizzo indicato per il DPO. PEC: crif@pec.crif.com. Modulo SIC: https://www.modulorichiesta.crif.com/"
+    },
+    {
+      "id": "experian-italia",
+      "nome": "Experian Italia S.p.A.",
+      "dominio": "experian.it",
+      "paese": "IT",
+      "categoria": "credito",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "stc.italy@experian.com",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.experian.it/consumatori/come-contattare-il-servizio-consumatori-di-experian",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "experian.com"
+      ],
+      "limitazioni": "Sistema di informazioni creditizie: secondo il titolare i dati corretti e aggiornati si cancellano automaticamente alla scadenza dei tempi di conservazione; la cancellazione anticipata è possibile solo per dati errati, non aggiornati o trattati illecitamente. Proponi accesso (art. 15) e, se serve, rettifica. Fonte: https://www.experian.it/consumatori/Informativa-SIC",
+      "note": "Servizio Consumatori. DPO: dpoItaly@experian.com. PEC: consumatori.experian@legalmail.it"
+    },
+    {
+      "id": "ctc",
+      "nome": "CTC - Consorzio per la Tutela del Credito S.c.a r.l.",
+      "dominio": "ctconline.it",
+      "paese": "IT",
+      "categoria": "credito",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://consumatore.ctconline.it/sic",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.ctconline.it/nuovo/informativa-privacy-e-faq/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "limitazioni": "Sistema di informazioni creditizie: secondo il titolare i dati corretti e aggiornati si cancellano automaticamente alla scadenza dei tempi di conservazione; la cancellazione anticipata è possibile solo per dati errati, non aggiornati o trattati illecitamente. Proponi accesso (art. 15) e, se serve, rettifica. Per il titolare la cancellazione richiede di dimostrare che il trattamento viola la legge.",
+      "note": "Il titolare chiede istanza firmata con copia di un documento d'identità e del codice fiscale (PEC ctc@pec.ctcmail.it). Nalo non li invia: decide l'utente, oscurando i campi superflui. DPO: rpd.pk@legalmail.it"
+    },
+    {
+      "id": "cerved",
+      "nome": "Cerved Group S.p.A.",
+      "dominio": "cerved.com",
+      "paese": "IT",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacybusinessinfo@iongroup.com",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.cerved.com/privacy/privacy-policy-sito",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "iongroup.com"
+      ],
+      "limitazioni": "Il titolare dichiara di poter conservare i dati per i termini di legge (art. 2947 c.c.) e per contenziosi.",
+      "note": "Oggetto suggerito dal titolare: 'Richiesta esercizio diritti privacy'. DPO: dpo@cerved.com. Le informative per informazione commerciale (PDF) non sono state lette."
+    },
+    {
+      "id": "cribis",
+      "nome": "CRIBIS S.r.l.",
+      "dominio": "cribis.com",
+      "paese": "IT",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "dirprivacy@cribis.com",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.cribis.com/it/privacy-policy/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "PEC: cribis@pec.crif.com. La policy letta riguarda il sito; l'informativa del database (https://www.cribis.com/it/informativa-privacy/) non è stata letta."
+    },
+    {
+      "id": "consodata",
+      "nome": "Consodata s.r.l.",
+      "dominio": "consodata.it",
+      "paese": "IT",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "contatti@consodata.it",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.consodata.it/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Indirizzo indicato per accesso, cancellazione e opposizione nell'informativa del modulo di contatto; un'informativa specifica del database marketing non è stata trovata."
+    },
+    {
+      "id": "paginebianche",
+      "nome": "Italiaonline S.p.A. (PagineBianche)",
+      "dominio": "paginebianche.it",
+      "paese": "IT",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "email",
+      "contatto": "info@italiaonline.it",
+      "dati_richiesti": [
+        "nome",
+        "telefono",
+        "citta",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://www.paginebianche.it/termini-condizioni",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "altri_domini": [
+        "italiaonline.it"
+      ],
+      "limitazioni": "Per i dati dell'elenco telefonico la cancellazione definitiva va chiesta al proprio operatore telefonico, che ne è titolare (indicazione del titolare).",
+      "note": "Modulo DPO (con verifica anti-bot, da compilare a mano): https://privacy.italiaonline.it/dpo/form-contatto-dpo"
+    },
+    {
+      "id": "atoka",
+      "nome": "SpazioDati S.r.l. (Atoka)",
+      "dominio": "atoka.io",
+      "paese": "IT",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@atoka.io",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://atoka.io/pages/it/data-privacy/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "altri_domini": [
+        "spaziodati.eu"
+      ],
+      "note": "DPO: dpo@spaziodati.eu. Il titolare si riserva di chiedere copia di un documento d'identità 'nei casi in cui ciò sia necessario': in quel caso fermati e chiedi all'utente."
+    },
+    {
+      "id": "reportaziende",
+      "nome": "Media Asset S.p.A. (ReportAziende.it)",
+      "dominio": "reportaziende.it",
+      "paese": "IT",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@mediaasset.it",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://www.reportaziende.it/privacy",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "altri_domini": [
+        "mediaasset.it"
+      ],
+      "note": "DPO: dpo@mediaasset.it. L'informativa letta riguarda visitatori e clienti del portale."
+    },
+    {
+      "id": "kaspr",
+      "nome": "KASPR SAS",
+      "dominio": "kaspr.io",
+      "paese": "FR",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@kaspr.io",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.kaspr.io/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "saymine.io"
+      ],
+      "note": "Modulo di opposizione: https://kaspr.privacy.saymine.io/kaspr"
+    },
+    {
+      "id": "pagesjaunes",
+      "nome": "Solocal SA (PagesJaunes)",
+      "dominio": "pagesjaunes.fr",
+      "paese": "FR",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "form",
+      "contatto": "https://www.pagesjaunes.fr/plusdeservices/nouscontacter/mescoordonnees",
+      "dati_richiesti": [
+        "nome",
+        "telefono",
+        "citta",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Il titolare può chiedere un giustificativo semplice (es. una fattura a proprio nome), non un documento d'identità. Posta: Solocal Group, DPO, 204 rond-point du Pont de Sèvres, 92649 Boulogne-Billancourt Cedex."
+    },
+    {
+      "id": "acxiom-de",
+      "nome": "Acxiom Deutschland GmbH",
+      "dominio": "acxiom.de",
+      "paese": "DE",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://www.acxiom.de/datenschutzanfragen/",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.acxiom.de/datenschutz/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "limitazioni": "Dopo un'opposizione il titolare conserva un blocco ('Sperrvermerk') per non usare più i dati.",
+      "note": "Posta: Acxiom Deutschland GmbH, Datenschutz, Speicherstraße 57-59, 60327 Frankfurt am Main."
+    },
+    {
+      "id": "az-direct",
+      "nome": "AZ Direct GmbH",
+      "dominio": "az-direct.com",
+      "paese": "DE",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "datenschutz@az-direct.com",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.az-direct.com/site/ib/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "limitazioni": "Il blocco pubblicitario ('Will keine Werbung') è conservato in modo permanente: serve a non ricevere altra pubblicità.",
+      "note": "Sulla pagina l'indirizzo è scritto come datenschutz(at)az-direct.com. L'informativa menziona copie di documenti d'identità, cancellate dopo la verifica: Nalo non le invia di sua iniziativa."
+    },
+    {
+      "id": "capaneo",
+      "nome": "Capaneo GmbH (ex SCHOBER Information Group Deutschland)",
+      "dominio": "capaneo.de",
+      "paese": "DE",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "datenschutz@capaneo.de",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://capaneo.de/datenschutz/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "altri_domini": [
+        "schober.de"
+      ],
+      "note": "Sulla pagina l'indirizzo è scritto come datenschutz[at]capaneo.de."
+    },
+    {
+      "id": "dasoertliche",
+      "nome": "Das Örtliche",
+      "dominio": "dasoertliche.de",
+      "paese": "DE",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "email",
+      "contatto": "datenschutz@dasoertliche-marketing.de",
+      "dati_richiesti": [
+        "nome",
+        "telefono",
+        "citta",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://www.dasoertliche.de/datenschutz",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "altri_domini": [
+        "dasoertliche-marketing.de",
+        "dtme.de"
+      ],
+      "limitazioni": "Per opporsi alla pubblicazione nell'elenco il titolare rimanda al proprio operatore telefonico.",
+      "note": "Il titolare non è indicato in modo univoco (pdm solutions GmbH / DTM Deutsche Tele Medien GmbH). Modifica o cancellazione dell'inserimento: https://www.dtme.de/ihr-eintrag/ihr-privater-eintrag/"
+    },
+    {
+      "id": "zoominfo",
+      "nome": "ZoomInfo Ireland Limited (ZoomInfo)",
+      "dominio": "zoominfo.com",
+      "paese": "IE",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://privacyrequest.zoominfo.com/remove/verify",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.zoominfo.com/legal/personal-information-notice",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Titolare per SEE/UK: ZoomInfo Ireland Limited. Accesso: https://privacyrequest.zoominfo.com/access/verify"
+    },
+    {
+      "id": "cognism",
+      "nome": "Cognism Limited",
+      "dominio": "cognism.com",
+      "paese": "GB",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@cognism.com",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.cognism.com/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "saymine.io"
+      ],
+      "note": "Contitolare: Cognism d.o.o. (Croazia). Privacy Centre: https://cognism.privacy.saymine.io/cognism"
+    },
+    {
+      "id": "acxiom-uk",
+      "nome": "Acxiom Limited",
+      "dominio": "acxiom.co.uk",
+      "paese": "GB",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.acxiom.co.uk/privacy/",
+      "dati_richiesti": [
+        "nome",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.acxiom.co.uk/privacy/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Canale verificato solo postale: Consumer Services Department, Acxiom Limited, Bankside 3, 90-100 Southwark St, London, England, SE1 0SW. L'email nella pagina è offuscata e non verificata."
+    },
+    {
+      "id": "experian-uk",
+      "nome": "Experian Ltd",
+      "dominio": "experian.co.uk",
+      "paese": "GB",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://www.experianmarketingservices.digital/OptOut/OptOut",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.experian.co.uk/privacy/consumer-information-portal/opt-out-options/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "experianmarketingservices.digital",
+        "experian.com"
+      ],
+      "limitazioni": "Il modulo riguarda l'opposizione al marketing; i dati di credit reference si cancellano solo in alcune circostanze.",
+      "note": "Diritti sui dati: https://www.experian.co.uk/privacy/consumer-information-portal/data-rights/"
+    },
+    {
+      "id": "equifax-uk",
+      "nome": "Equifax Limited",
+      "dominio": "equifax.co.uk",
+      "paese": "GB",
+      "categoria": "credito",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "UKDPO@equifax.com",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
+      "fonte_ufficiale": "https://www.equifax.co.uk/privacy-hub/ein",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "equifax.com"
+      ],
+      "limitazioni": "Credit reference agency: per il titolare la cancellazione si applica solo in alcune circostanze. Proponi accesso e rettifica.",
+      "note": "Posta: Equifax Limited, Data Protection Officer, PO Box 10036, Leicester, LE3 4FS."
+    },
+    {
+      "id": "ukphonebook",
+      "nome": "Simunix Limited (ukphonebook.com)",
+      "dominio": "ukphonebook.com",
+      "paese": "GB",
+      "categoria": "ricerca_persone",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "form",
+      "contatto": "https://www.ukphonebook.com/remove-me",
+      "dati_richiesti": [
+        "nome",
+        "citta",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://ukphonebook.com/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Modulo di rimozione da compilare a mano (l'invio automatico è bloccato dal sito)."
+    },
+    {
+      "id": "lusha",
+      "nome": "Lusha Systems Inc.",
+      "dominio": "lusha.com",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://www.lusha.com/privacy-center/request-removal/",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.lusha.com/legal/privacy_policy/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Rappresentante UE/UK: Prighter Group (https://app.prighter.com/portal/Lusha)."
+    },
+    {
+      "id": "apollo",
+      "nome": "ZenLeads, Inc. d/b/a Apollo.io",
+      "dominio": "apollo.io",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@apollo.io",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.apollo.io/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "DPO UE/UK: dpo@apollo.io. Rappresentante UE: apollo@lionheartsquared.eu."
+    },
+    {
+      "id": "hunter",
+      "nome": "Hunter Web Services, Inc.",
+      "dominio": "hunter.io",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@hunter.io",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://hunter.io/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Modulo: https://hunter.io/claim. Rappresentante UE/UK: contact@gdprlocal.com."
+    },
+    {
+      "id": "rocketreach",
+      "nome": "RocketReach",
+      "dominio": "rocketreach.co",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "privacy@rocketreach.co",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://rocketreach.co/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Modulo di rimozione: https://rocketreach.co/remove-profile"
+    },
+    {
+      "id": "seamless",
+      "nome": "Seamless Contacts, Inc. (Seamless.AI)",
+      "dominio": "seamless.ai",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://preferences.seamless.ai/",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://www.seamless.ai/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "seamlessleads.com"
+      ],
+      "note": "Email privacy: privacy@seamlessleads.com. Rappresentante UE: eurep@itgovernance.eu; UK: ukrep@grcilaw.com."
+    },
+    {
+      "id": "snov",
+      "nome": "Snovio Inc. (Snov.io)",
+      "dominio": "snov.io",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "email",
+      "contatto": "help@snov.io",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://snov.io/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "DPO: snovio_dpo@snov.io. Modulo: https://app.snov.io/clear-email/"
+    },
+    {
+      "id": "clearbit",
+      "nome": "HubSpot, Inc. (Clearbit)",
+      "dominio": "clearbit.com",
+      "paese": "US",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "form",
+      "contatto": "https://preferences.hubspot.com/?locale=en",
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
+      "fonte_ufficiale": "https://clearbit.com/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "altri_domini": [
+        "hubspot.com"
+      ],
+      "note": "Email privacy: privacy@hubspot.com."
+    },
+    {
+      "id": "pipl",
+      "nome": "Pipl, Inc.",
+      "dominio": "pipl.com",
+      "paese": "ZZ",
+      "categoria": "ricerca_persone",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "email",
+      "contatto": "privacy@pipl.com",
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "url_esposizione"
+      ],
+      "fonte_ufficiale": "https://pipl.com/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Paese del titolare non indicato sulla pagina. Modulo: https://pipl.com/personal-information-removal-request (il titolare indica che serve una verifica dell'identità)."
+    },
+    {
+      "id": "syncme",
+      "nome": "Sync.Me Solutions Inc",
+      "dominio": "sync.me",
+      "paese": "ZZ",
+      "categoria": "identificazione_chiamate",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "email",
+      "contatto": "privacy@sync.me",
+      "dati_richiesti": [
+        "nome",
+        "telefono"
+      ],
+      "fonte_ufficiale": "https://sync.me/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": true,
+      "note": "Paese del titolare non indicato sulla pagina. Pagina di rimozione: https://sync.me/unsubscribe"
+    },
+    {
+      "id": "truecaller",
+      "nome": "Truecaller",
+      "dominio": "truecaller.com",
+      "paese": "ZZ",
+      "categoria": "identificazione_chiamate",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.truecaller.com/privacy-policy",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.truecaller.com/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: lo strumento di lettura non può aprire il sito. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "webmii",
+      "nome": "Webmii",
+      "dominio": "webmii.com",
+      "paese": "ZZ",
+      "categoria": "ricerca_persone",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.webmii.com/privacy",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.webmii.com/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: connessione interrotta. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "infobel",
+      "nome": "Infobel",
+      "dominio": "infobel.com",
+      "paese": "ZZ",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.infobel.com/en/privacy",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.infobel.com/en/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "192com",
+      "nome": "192.com",
+      "dominio": "192.com",
+      "paese": "GB",
+      "categoria": "ricerca_persone",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.192.com/privacy/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.192.com/privacy/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "peopledatalabs",
+      "nome": "People Data Labs",
+      "dominio": "peopledatalabs.com",
+      "paese": "ZZ",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://privacy.peopledatalabs.com/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://privacy.peopledatalabs.com/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: pagina che richiede JavaScript. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "lexisnexis-risk-uk",
+      "nome": "LexisNexis Risk Solutions UK",
+      "dominio": "lexisnexis.co.uk",
+      "paese": "GB",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.lexisnexis.co.uk/privacy",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.lexisnexis.co.uk/privacy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: redirect verso pagina non leggibile. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "kompass",
+      "nome": "Kompass International",
+      "dominio": "kompass.com",
+      "paese": "ZZ",
+      "categoria": "contatti_professionali",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.kompass.com/privacy-policy/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.kompass.com/privacy-policy/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "transunion-uk",
+      "nome": "TransUnion International UK",
+      "dominio": "transunion.co.uk",
+      "paese": "GB",
+      "categoria": "credito",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.transunion.co.uk/privacy-policy",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.transunion.co.uk/privacy-policy",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "deutsche-post-direkt",
+      "nome": "Deutsche Post Direkt GmbH",
+      "dominio": "deutschepost.de",
+      "paese": "DE",
+      "categoria": "marketing",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: la pagina non indica né titolare né canale; dettagli in PDF non letti. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "dnb-italia",
+      "nome": "Dun & Bradstreet Italia",
+      "dominio": "dnb.com",
+      "paese": "IT",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.dnb.com/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.dnb.com/",
+      "ultima_verifica": "2026-12-05",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "11880",
+      "nome": "11880 Internet Services AG",
+      "dominio": "11880.com",
+      "paese": "DE",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://unternehmen.11880.com/datenschutz",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://unternehmen.11880.com/datenschutz",
+      "ultima_verifica": "2026-12-06",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-06: indirizzi email offuscati nella pagina. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "dastelefonbuch",
+      "nome": "Das Telefonbuch",
+      "dominio": "dastelefonbuch.de",
+      "paese": "DE",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.dastelefonbuch.de/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.dastelefonbuch.de/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-06: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "paginasblancas",
+      "nome": "Páginas Blancas",
+      "dominio": "paginasblancas.es",
+      "paese": "ES",
+      "categoria": "elenchi_telefonici",
+      "tipo_ricontrollo": "ricerca_persone",
+      "canale": "manuale",
+      "contatto": "https://www.paginasblancas.es/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.paginasblancas.es/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-06: errore DNS. Da verificare a mano sulla fonte ufficiale."
+    },
+    {
+      "id": "ufficiocamerale",
+      "nome": "Ufficiocamerale.it",
+      "dominio": "ufficiocamerale.it",
+      "paese": "IT",
+      "categoria": "informazioni_commerciali",
+      "tipo_ricontrollo": "broker",
+      "canale": "manuale",
+      "contatto": "https://www.ufficiocamerale.it/",
+      "dati_richiesti": [
+        "nome"
+      ],
+      "fonte_ufficiale": "https://www.ufficiocamerale.it/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": false,
+      "note": "Verifica automatica non riuscita il 2026-12-06: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+    }
+  ]
 }

@@ -62,7 +62,7 @@ def build_eml(mittente: str, destinatario: str, oggetto: str, corpo: str, riferi
     return msg.as_bytes()
 
 
-def analyze_eml(path: Path, dominio_atteso: str | None) -> dict:
+def analyze_eml(path: Path, domini_attesi: list[str] | None) -> dict:
     """Estrae mittente, link, allegati e anomalie da un'email ricevuta."""
     with open(path, "rb") as fh:
         msg = BytesParser(policy=policy.default).parse(fh)
@@ -98,21 +98,26 @@ def analyze_eml(path: Path, dominio_atteso: str | None) -> dict:
     dominio_mittente = mittente.rsplit("@", 1)[-1].lower() if "@" in mittente else ""
 
     anomalie: list[str] = []
+    domini_attesi = domini_attesi or []
+
+    def atteso(host: str) -> bool:
+        return any(domain_matches(host, d) for d in domini_attesi)
+
     links = list(dict.fromkeys(l.rstrip(".,;:") for l in links))
     link_info = []
     for link in links:
         host = host_of(link)
-        ok = bool(dominio_atteso) and domain_matches(host, dominio_atteso)
+        ok = atteso(host)
         link_info.append({"url": link, "dominio": host, "dominio_atteso": ok})
-        if dominio_atteso and not ok:
+        if domini_attesi and not ok:
             anomalie.append(f"Link verso un dominio diverso dal catalogo: {host}")
         if host.startswith("xn--") or ".xn--" in host:
             anomalie.append(f"Dominio punycode (possibile imitazione): {host}")
-    if dominio_atteso and dominio_mittente and not domain_matches(dominio_mittente, dominio_atteso):
+    if domini_attesi and dominio_mittente and not atteso(dominio_mittente):
         anomalie.append(f"Mittente con dominio diverso dal catalogo: {dominio_mittente}")
-    if reply_to and "@" in reply_to and dominio_atteso:
+    if reply_to and "@" in reply_to and domini_attesi:
         rt_domain = reply_to.rsplit("@", 1)[-1]
-        if not domain_matches(rt_domain, dominio_atteso):
+        if not atteso(rt_domain):
             anomalie.append(f"Reply-To verso un dominio diverso dal catalogo: {rt_domain}")
     if RICHIESTA_DOCUMENTI.search(testo):
         anomalie.append("Il messaggio sembra chiedere documenti o dati identificativi aggiuntivi: "

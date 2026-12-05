@@ -72,5 +72,41 @@ class UsableTest(NaloTestCase):
             catalog.load_catalog()
 
 
+
+class CatalogoRealeTest(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads(catalog.CATALOG_PATH.read_text(encoding="utf-8"))
+
+    def test_copertura_minima_verificata(self):
+        verificati = [b for b in self.data["broker"] if b["verificato"]]
+        self.assertGreaterEqual(len(verificati), 25)
+        self.assertGreaterEqual(len([b for b in verificati if b["paese"] == "IT"]), 5)
+
+    def test_nessun_dominio_di_esempio(self):
+        testo = json.dumps(self.data)
+        self.assertNotIn("example.", testo)
+
+    def test_copertura_md_allineata(self):
+        brokers = {b["id"]: {**b, "origine": "catalogo"} for b in self.data["broker"]}
+        atteso = catalog.coverage_markdown(brokers)
+        md = (catalog.SCHEMA_PATH.parents[1] / "references" / "catalogo.md").read_text(encoding="utf-8")
+        self.assertEqual(md, atteso, "rigenera con: nalo.py catalogo copertura > references/catalogo.md")
+
+
+class DominiTest(unittest.TestCase):
+    def test_contatto_fuori_dominio_rifiutato(self):
+        data = fixture()
+        data["broker"][0]["contatto"] = "privacy@altro.example.net"
+        self.assertTrue(any("contatto" in e for e in catalog.validate_catalog(data, OGGI)))
+        data = fixture()
+        data["broker"][0]["contatto"] = "privacy@persone-privacy.example.org"  # in altri_domini
+        self.assertEqual(catalog.validate_catalog(data, OGGI), [])
+
+    def test_fonte_fuori_dominio_rifiutata(self):
+        data = fixture()
+        data["broker"][0]["fonte_ufficiale"] = "https://aggregatore.example.net/broker"
+        self.assertTrue(any("fonte" in e for e in catalog.validate_catalog(data, OGGI)))
+
+
 if __name__ == "__main__":
     unittest.main()

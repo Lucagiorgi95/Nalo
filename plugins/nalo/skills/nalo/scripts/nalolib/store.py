@@ -12,7 +12,7 @@ from pathlib import Path
 
 from . import NaloError
 from . import dates
-from .catalog import get_broker, load_catalog, require_usable
+from .catalog import domini, get_broker, load_catalog, require_usable
 from .mail import build_eml
 from .states import (BLOCCANO_DUPLICATI, IN_CORSO, PROVE_DI_COMPLETAMENTO, check_transition)
 from .templates import TIPI_RICHIESTA, identificativi, render, render_markdown
@@ -177,7 +177,7 @@ class Store:
         if broker_id is None:
             host = host_of(norm)
             for b in load_catalog().values():
-                if domain_matches(host, b["dominio"]):
+                if any(domain_matches(host, d) for d in domini(b)):
                     broker_id = b["id"]
                     break
         elif broker_id not in load_catalog():
@@ -270,7 +270,13 @@ class Store:
         tipo_msg = "richiesta" if broker["canale"] == "email" else "manuale"
         self._add_message(pid, tipo_msg, broker["contatto"], oggetto, corpo, oggi)
         self.db.commit()
-        return self.case(pid)
+        out = self.case(pid)
+        if tipo == "cancellazione" and broker.get("limitazioni"):
+            out["avviso"] = ("Il titolare dichiara limiti alla cancellazione: " + broker["limitazioni"]
+                             + " Valuta con l'utente se usare invece una richiesta di accesso o di opposizione.")
+        if broker.get("note"):
+            out["note_broker"] = broker["note"]
+        return out
 
     def _exposure(self, esposizione_id: int) -> dict:
         row = self.db.execute("SELECT * FROM esposizioni WHERE id = ?", (esposizione_id,)).fetchone()

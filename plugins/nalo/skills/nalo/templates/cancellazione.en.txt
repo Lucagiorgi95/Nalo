@@ -5,14 +5,14 @@ Dear $broker_nome,
 Under Regulation (EU) 2016/679 (GDPR) and, where applicable, the UK GDPR, I request that you:
 
 1. erase without undue delay all personal data concerning me (Article 17);
-2. treat this message also as an objection to any processing based on legitimate interests and, in any case, to processing for direct marketing (Article 21);
+2. treat this message also as an objection to processing for direct marketing, including profiling (Article 21(2) and (3)), and, on grounds relating to my particular situation (I have no relationship with you and did not give you my data), to any processing based on legitimate interests (Article 21(1));
 3. communicate the erasure to every recipient to whom my data were disclosed, and tell me who they are (Article 19);
 4. tell me the source from which you obtained my data (Article 15(1)(g)).
 
 Data to locate me in your records:
 $identificativi
 
-Please reply within one month of receipt (Article 12(3)). If you believe you must retain some data, please tell me which data and on what legal basis.
+Please reply within one month of receipt (Article 12(3) GDPR; for UK controllers, the time limit in Article 12A UK GDPR). If you believe you must retain some data, please tell me which data and on what legal basis.
 
 I am not attaching any identity document: the data above are sufficient to identify me. If you have reasonable doubts about my identity (Article 12(6)), please tell me the minimum information you need.
 

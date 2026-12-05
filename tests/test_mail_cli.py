@@ -9,7 +9,7 @@ from nalolib.mail import analyze_eml
 
 class AnalisiEmailTest(NaloTestCase):
     def test_email_sospetta(self):
-        r = analyze_eml(FIXTURES / "risposta_sospetta.eml", "persone.example.com")
+        r = analyze_eml(FIXTURES / "risposta_sospetta.eml", ["persone.example.com"])
         anomalie = " ".join(r["anomalie"])
         self.assertIn("altro-dominio.example.org", anomalie)  # link e Reply-To estranei
         self.assertIn("Reply-To", anomalie)
@@ -21,7 +21,7 @@ class AnalisiEmailTest(NaloTestCase):
         self.assertFalse(domini["evil.example.net"])
 
     def test_email_pulita(self):
-        r = analyze_eml(FIXTURES / "risposta_conferma.eml", "persone.example.com")
+        r = analyze_eml(FIXTURES / "risposta_conferma.eml", ["persone.example.com"])
         self.assertEqual(r["anomalie"], [])
 
     def test_sottodominio_ingannevole(self):
@@ -62,3 +62,12 @@ class CliTest(NaloTestCase):
         code, r = self.run_cli("pratica", "nuova", "--broker", "esempio-non-verificato")
         self.assertEqual(code, 2)
         self.assertIn("non è verificato", r["errore"])
+
+
+class AnalisiAltriDominiTest(NaloTestCase):
+    def test_altri_domini_accettati(self):
+        r = analyze_eml(FIXTURES / "risposta_sospetta.eml",
+                        ["persone.example.com", "persone-privacy.example.org"])
+        domini = {l["dominio"]: l["dominio_atteso"] for l in r["link"]}
+        self.assertTrue(domini["persone.example.com"])
+        self.assertFalse(domini["upload.altro-dominio.example.org"])

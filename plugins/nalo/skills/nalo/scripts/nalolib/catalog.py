@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from . import NaloError
-from .util import DATA_DIR, nalo_home, today
+from .util import DATA_DIR, domain_matches, host_of, nalo_home, today
 
 SCHEMA_PATH = DATA_DIR / "catalogo.schema.json"
 CATALOG_PATH = DATA_DIR / "catalogo.json"
@@ -89,6 +89,12 @@ def validate_catalog(data: Any, oggi: date | None = None) -> list[str]:
             errors.append(f"{where}: canale email ma contatto non è un indirizzo email")
         if b["canale"] in ("form", "manuale") and not b["contatto"].startswith("https://"):
             errors.append(f"{where}: canale {b['canale']} richiede un URL https nel contatto")
+        # Il contatto deve stare su un dominio ufficiale dichiarato: blocca refusi e domini estranei.
+        host = b["contatto"].rsplit("@", 1)[-1] if b["canale"] == "email" else host_of(b["contatto"])
+        if not any(domain_matches(host, d) for d in domini(b)):
+            errors.append(f"{where}: il contatto ({host}) non è sul dominio né su altri_domini")
+        if not any(domain_matches(host_of(b["fonte_ufficiale"]), d) for d in domini(b)):
+            errors.append(f"{where}: la fonte ufficiale non è sul dominio né su altri_domini")
         try:
             verifica = date.fromisoformat(b["ultima_verifica"])
         except ValueError:
@@ -136,6 +142,41 @@ def get_broker(broker_id: str) -> dict:
     if broker_id not in brokers:
         raise NaloError(f"Broker sconosciuto: {broker_id!r}")
     return brokers[broker_id]
+
+
+def domini(broker: dict) -> list[str]:
+    """Dominio principale più gli altri domini ufficiali del titolare."""
+    return [broker["dominio"], *broker.get("altri_domini", [])]
+
+
+def coverage_markdown(brokers: dict[str, dict]) -> str:
+    """Tabella di copertura del catalogo ufficiale (references/catalogo.md)."""
+    ufficiali = [b for b in brokers.values() if b.get("origine", "catalogo") == "catalogo"]
+    ver = [b for b in ufficiali if b["verificato"]]
+    paesi: dict[str, int] = {}
+    for b in ver:
+        paesi[b["paese"]] = paesi.get(b["paese"], 0) + 1
+    righe = [
+        "# Catalogo dei broker: copertura", "",
+        "> File generato da `nalo.py catalogo copertura`: non modificarlo a mano.", "",
+        f"Voci totali: {len(ufficiali)}. Verificate e utilizzabili: {len(ver)}. "
+        f"Non verificate (invio bloccato): {len(ufficiali) - len(ver)}.", "",
+        "Verificate per paese del titolare: "
+        + ", ".join(f"{k} {v}" for k, v in sorted(paesi.items())) + " (ZZ = paese non indicato dal titolare).", "",
+        "Una voce è verificata solo se il contatto compare alla lettera sulla fonte ufficiale indicata.",
+        "Canale `form` o `manuale`: Nalo prepara una checklist, l'invio lo fai tu.", "",
+        "| Id | Titolare | Paese | Categoria | Canale | Ricontrollo | Verificata il | Stato |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+    for b in sorted(ufficiali, key=lambda x: (not x["verificato"], x["paese"], x["id"])):
+        stato = "verificata" if b["verificato"] else "**da verificare**"
+        righe.append(f"| `{b['id']}` | {b['nome']} | {b['paese']} | {b['categoria']} | {b['canale']} | "
+                     f"{b['tipo_ricontrollo']} | {b['ultima_verifica']} | {stato} |")
+    da_fare = [b for b in ufficiali if not b["verificato"]]
+    if da_fare:
+        righe += ["", "## Da verificare", ""]
+        righe += [f"- `{b['id']}`: {b.get('note', '')}" for b in da_fare]
+    return "\n".join(righe) + "\n"
 
 
 def require_usable(broker: dict) -> None:

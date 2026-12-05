@@ -1,8 +1,15 @@
 # Bozza di reclamo all'autorità di controllo (art. 77 GDPR)
 
 > Bozza generata da Nalo il $data. Non è consulenza legale. Prima di presentarla
-> controlla i dati, completa le parti tra [parentesi quadre] e usa il modulo e
-> il canale indicati dall'autorità (vedi `references/legale.md`).
+> controlla i dati e completa le parti tra [parentesi quadre]. Riporta il contenuto
+> nel modello ufficiale del Garante:
+> https://www.garanteprivacy.it/garante/document?ID=9041366
+>
+> Come presentarlo (fonte: https://www.garanteprivacy.it/diritti/come-agire-per-tutelare-i-tuoi-dati-personali/reclamo):
+> PEC a protocollo@pec.gpdp.it, raccomandata A/R al Garante per la protezione dei dati
+> personali, Piazza Venezia 11, 00187 Roma, oppure consegna a mano. Va firmato con firma
+> digitale o autenticata; con firma autografa si allega copia di un documento d'identità
+> valido. Il reclamo è gratuito. Il documento va all'autorità, non al broker.
 
 ## Reclamante
 

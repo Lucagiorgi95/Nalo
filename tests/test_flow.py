@@ -238,5 +238,20 @@ class FlussoTest(NaloTestCase):
         self.assertTrue(estranea.exists())
 
 
+
+class AltriDominiTest(NaloTestCase):
+    def test_esposizione_su_altro_dominio_ufficiale(self):
+        st = self.store()
+        e = st.add_exposure("https://www.persone-privacy.example.org/scheda/1")
+        self.assertEqual(e["broker_id"], "esempio-persone")
+
+    def test_avviso_limitazioni(self):
+        st = self.store()
+        p = st.create_case("esempio-marketing")
+        self.assertIn("limiti alla cancellazione", p["avviso"])
+        p2 = st.create_case("esempio-marketing", tipo="accesso")
+        self.assertNotIn("avviso", p2)
+
+
 if __name__ == "__main__":
     unittest.main()

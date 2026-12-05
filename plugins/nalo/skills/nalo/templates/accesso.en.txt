@@ -13,7 +13,7 @@ Under Article 15 of Regulation (EU) 2016/679 (GDPR) and, where applicable, the U
 Data to locate me in your records:
 $identificativi
 
-Please reply within one month of receipt (Article 12(3)).
+Please reply within one month of receipt (Article 12(3) GDPR; for UK controllers, the time limit in Article 12A UK GDPR).
 
 Kind regards,
 $nome

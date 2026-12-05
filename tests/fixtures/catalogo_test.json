@@ -10,10 +10,17 @@
       "tipo_ricontrollo": "ricerca_persone",
       "canale": "email",
       "contatto": "privacy@persone.example.com",
-      "dati_richiesti": ["nome", "email", "url_esposizione"],
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "url_esposizione"
+      ],
       "fonte_ufficiale": "https://persone.example.com/privacy",
       "ultima_verifica": "2026-01-10",
-      "verificato": true
+      "verificato": true,
+      "altri_domini": [
+        "persone-privacy.example.org"
+      ]
     },
     {
       "id": "esempio-marketing",
@@ -24,10 +31,15 @@
       "tipo_ricontrollo": "broker",
       "canale": "email",
       "contatto": "dpo@marketing.example.com",
-      "dati_richiesti": ["nome", "email", "citta"],
+      "dati_richiesti": [
+        "nome",
+        "email",
+        "citta"
+      ],
       "fonte_ufficiale": "https://marketing.example.com/privacy-notice",
       "ultima_verifica": "2026-01-10",
-      "verificato": true
+      "verificato": true,
+      "limitazioni": "Dati di credito fittizi: cancellazione solo se errati."
     },
     {
       "id": "esempio-modulo",
@@ -38,7 +50,10 @@
       "tipo_ricontrollo": "broker",
       "canale": "form",
       "contatto": "https://modulo.example.com/privacy/richiesta",
-      "dati_richiesti": ["nome", "telefono"],
+      "dati_richiesti": [
+        "nome",
+        "telefono"
+      ],
       "fonte_ufficiale": "https://modulo.example.com/privacy",
       "ultima_verifica": "2026-01-10",
       "verificato": true
@@ -52,7 +67,10 @@
       "tipo_ricontrollo": "broker",
       "canale": "email",
       "contatto": "privacy@ignoto.example.com",
-      "dati_richiesti": ["nome", "email"],
+      "dati_richiesti": [
+        "nome",
+        "email"
+      ],
       "fonte_ufficiale": "https://ignoto.example.com/privacy",
       "ultima_verifica": "2026-01-10",
       "verificato": false

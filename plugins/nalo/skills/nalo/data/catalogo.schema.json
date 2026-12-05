@@ -2,48 +2,132 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Catalogo dei broker di Nalo",
   "type": "object",
-  "required": ["versione", "broker"],
+  "required": [
+    "versione",
+    "broker"
+  ],
   "additionalProperties": false,
   "properties": {
-    "versione": { "type": "integer", "minimum": 1 },
-    "broker": { "type": "array", "items": { "$ref": "#/$defs/broker" } }
+    "versione": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "broker": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/broker"
+      }
+    }
   },
   "$defs": {
     "broker": {
       "type": "object",
       "required": [
-        "id", "nome", "dominio", "paese", "categoria", "tipo_ricontrollo", "canale",
-        "contatto", "dati_richiesti", "fonte_ufficiale", "ultima_verifica", "verificato"
+        "id",
+        "nome",
+        "dominio",
+        "paese",
+        "categoria",
+        "tipo_ricontrollo",
+        "canale",
+        "contatto",
+        "dati_richiesti",
+        "fonte_ufficiale",
+        "ultima_verifica",
+        "verificato"
       ],
       "additionalProperties": false,
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-        "nome": { "type": "string", "minLength": 1 },
-        "dominio": { "type": "string", "pattern": "^([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}$" },
-        "paese": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dominio": {
+          "type": "string",
+          "pattern": "^([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}$"
+        },
+        "paese": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$",
+          "description": "ISO 3166-1 alpha-2 del titolare; ZZ se non verificato"
+        },
         "categoria": {
           "type": "string",
           "enum": [
-            "ricerca_persone", "marketing", "informazioni_commerciali", "credito",
-            "elenchi_telefonici", "identificazione_chiamate", "altro"
+            "ricerca_persone",
+            "marketing",
+            "contatti_professionali",
+            "informazioni_commerciali",
+            "credito",
+            "elenchi_telefonici",
+            "identificazione_chiamate",
+            "altro"
           ]
         },
-        "tipo_ricontrollo": { "type": "string", "enum": ["ricerca_persone", "broker"] },
-        "canale": { "type": "string", "enum": ["email", "form", "manuale"] },
-        "contatto": { "type": "string", "minLength": 3 },
+        "tipo_ricontrollo": {
+          "type": "string",
+          "enum": [
+            "ricerca_persone",
+            "broker"
+          ]
+        },
+        "canale": {
+          "type": "string",
+          "enum": [
+            "email",
+            "form",
+            "manuale"
+          ]
+        },
+        "contatto": {
+          "type": "string",
+          "minLength": 3
+        },
         "dati_richiesti": {
           "type": "array",
           "uniqueItems": true,
           "items": {
             "type": "string",
-            "enum": ["nome", "email", "telefono", "citta", "indirizzo", "data_nascita", "url_esposizione"]
+            "enum": [
+              "nome",
+              "email",
+              "telefono",
+              "citta",
+              "indirizzo",
+              "url_esposizione"
+            ]
           }
         },
-        "fonte_ufficiale": { "type": "string", "pattern": "^https://" },
-        "ultima_verifica": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
-        "verificato": { "type": "boolean" },
-        "note": { "type": "string" },
-        "limitazioni": { "type": "string" }
+        "fonte_ufficiale": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "ultima_verifica": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "verificato": {
+          "type": "boolean"
+        },
+        "note": {
+          "type": "string"
+        },
+        "limitazioni": {
+          "type": "string"
+        },
+        "altri_domini": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}$"
+          },
+          "description": "domini ufficiali da cui il titolare può scrivere o su cui ospita i moduli"
+        }
       }
     }
   }
