@@ -33,7 +33,7 @@ Il $data_richiesta ho inviato al titolare una richiesta di $richiesta_tipo ai se
 
 ## Richiesta all'autorità
 
-Chiedo che l'autorità accerti la violazione e ordini al titolare di soddisfare la richiesta (art. 58, par. 2, lett. c GDPR).
+Chiedo che l'autorità accerti la violazione e adotti i provvedimenti necessari perché il titolare dia seguito alla mia richiesta.
 
 ## Cronologia
 

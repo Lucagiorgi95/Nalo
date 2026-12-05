@@ -149,6 +149,33 @@ def domini(broker: dict) -> list[str]:
     return [broker["dominio"], *broker.get("altri_domini", [])]
 
 
+def save_personal_entry(entry: dict) -> dict:
+    """Aggiunge o sostituisce una voce del catalogo personale, validando tutto il file."""
+    from .util import private_write
+    path = personal_catalog_path()
+    data = _load_file(path)
+    ufficiali = {b["id"] for b in _load_file(CATALOG_PATH)["broker"]}
+    if entry["id"] in ufficiali:
+        raise NaloError(f"L'id {entry['id']!r} esiste nel catalogo ufficiale: scegline un altro")
+    data["broker"] = [b for b in data["broker"] if b["id"] != entry["id"]] + [entry]
+    errors = validate_catalog(data)
+    if errors:
+        raise NaloError("Voce non valida:\n  " + "\n  ".join(errors))
+    private_write(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+    return entry
+
+
+def remove_personal_entry(broker_id: str) -> None:
+    from .util import private_write
+    path = personal_catalog_path()
+    data = _load_file(path)
+    rest = [b for b in data["broker"] if b["id"] != broker_id]
+    if len(rest) == len(data["broker"]):
+        raise NaloError(f"Nessuna voce personale con id {broker_id!r}")
+    data["broker"] = rest
+    private_write(path, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
 def coverage_markdown(brokers: dict[str, dict]) -> str:
     """Tabella di copertura del catalogo ufficiale (references/catalogo.md)."""
     ufficiali = [b for b in brokers.values() if b.get("origine", "catalogo") == "catalogo"]

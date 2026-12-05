@@ -319,6 +319,61 @@ class Store:
         self.db.commit()
         return self.message(mid)
 
+    def edit_message(self, mid: int, corpo: str, oggetto: str | None = None) -> dict:
+        """Modifica una bozza prima dell'anteprima (es. frasi non vere per quel titolare)."""
+        m = self.message(mid)
+        if m["stato"] != "bozza":
+            raise NaloError(f"Si modificano solo le bozze (messaggio {mid}: {m['stato']})")
+        if not corpo.strip():
+            raise NaloError("Il testo non può essere vuoto")
+        self.db.execute("UPDATE messaggi SET corpo = ?, oggetto = ? WHERE id = ?",
+                        (corpo if corpo.endswith("\n") else corpo + "\n", oggetto or m["oggetto"], mid))
+        self._event(m["pratica_id"], "bozza_modificata", today(), dettaglio=f"messaggio {mid}")
+        self.db.commit()
+        return self.message(mid)
+
+    def sendable(self, ids: list[int]) -> list[dict]:
+        """Messaggi pronti per l'invio SMTP: confermati, con .eml, verso broker verificati."""
+        out = []
+        for mid in ids:
+            m = self.message(mid)
+            if m["stato"] != "pronto" or m["tipo"] == "manuale" or not m["file"]:
+                raise NaloError(f"Il messaggio {mid} non è un'email confermata pronta all'invio")
+            require_usable(get_broker(self.case(m["pratica_id"])["broker_id"]))
+            if not Path(m["file"]).exists():
+                raise NaloError(f"File mancante: {m['file']}")
+            out.append(m)
+        return out
+
+    def send_smtp(self, ids: list[int]) -> list[dict]:
+        from .mailio import smtp_send
+        msgs = self.sendable(ids)
+        smtp_send([Path(m["file"]) for m in msgs], self.get_profile()["email"][0])
+        return [self.mark_sent(m["id"]) for m in msgs]
+
+    def fetch_inbox(self, since: date) -> list[dict]:
+        """Scarica le email dei broker con pratiche aperte e le collega alle pratiche.
+        Le email salvate sono dati non fidati: vanno analizzate con analyze_eml."""
+        from .mailio import REF_RE, imap_fetch, save_raw
+        catalogo = load_catalog()
+        aperte = [p for p in self.cases() if p["stato"] not in ("da_inviare", "completata", "ricomparso")]
+        dest = ensure_private_dir(self.home / "inbox")
+        trovate = []
+        for item in imap_fetch(since, self.get_profile()["email"][0]):
+            dominio = item["mittente"].rsplit("@", 1)[-1]
+            ref = REF_RE.search(item["oggetto"])
+            candidate = [p for p in aperte if ref and p["id"] == int(ref.group(1))]
+            if not candidate:
+                candidate = [p for p in aperte
+                             if any(domain_matches(dominio, d) for d in domini(catalogo[p["broker_id"]]))]
+            if not candidate:
+                continue  # email non legata a pratiche: non viene salvata
+            path = save_raw(dest, item)
+            trovate.append({"file": str(path), "mittente": item["mittente"], "oggetto": item["oggetto"],
+                            "data": item["data"], "pratiche_candidate": [p["id"] for p in candidate],
+                            "riferimento_in_oggetto": bool(ref)})
+        return trovate
+
     def message(self, mid: int) -> dict:
         row = self.db.execute("SELECT * FROM messaggi WHERE id = ?", (mid,)).fetchone()
         if not row:
@@ -538,7 +593,7 @@ class Store:
                 private_write(dst, src.read_bytes())
                 allegati.append(f"- {dst.name}: {pr['tipo']} del {pr['data']} (sha256 {pr['sha256'][:16]}…)")
         cronologia = "\n".join(
-            f"- {e['data']}: {e['tipo']}" + (f" ({e['da_stato']} → {e['a_stato']})" if e["a_stato"] else "")
+            f"- {e['data']}: {e['tipo']}" + (f" ({e['da_stato'] or 'nuova'} → {e['a_stato']})" if e["a_stato"] else "")
             for e in self.db.execute("SELECT * FROM eventi WHERE pratica_id = ? ORDER BY id", (pid,))
         )
         profilo = self.get_profile()
