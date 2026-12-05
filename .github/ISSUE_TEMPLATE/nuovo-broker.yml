@@ -1,0 +1,41 @@
+name: Nuovo broker o correzione del catalogo
+description: Proponi un broker da aggiungere o un contatto da correggere (serve la fonte ufficiale)
+labels: [catalogo]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Non inserire dati personali** (tuoi o di altri): niente nomi, email personali, link a schede che ti riguardano.
+        Ogni voce richiede una fonte ufficiale sul dominio del titolare in cui il contatto compare alla lettera.
+  - type: input
+    id: nome
+    attributes:
+      label: Titolare (ragione sociale) e sito
+      placeholder: "Esempio S.r.l. — esempio.it"
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: URL della fonte ufficiale (informativa privacy o pagina dei diritti)
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: citazione
+    attributes:
+      label: Citazione testuale che contiene il contatto
+      description: Copia la frase esatta della pagina.
+    validations:
+      required: true
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria
+      options: [ricerca_persone, marketing, contatti_professionali, informazioni_commerciali, credito, elenchi_telefonici, identificazione_chiamate, altro]
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Note (documenti richiesti, limiti legali, canali alternativi)

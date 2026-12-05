@@ -1,0 +1,6 @@
+# Indirizzi pubblici di enti e aziende ammessi nel repository (non dati personali).
+# I contatti del catalogo (plugins/nalo/skills/nalo/data/catalogo.json) sono già ammessi.
+protocollo@pec.gpdp.it                     # Garante privacy, reclami (fonte: garanteprivacy.it)
+iscrizione@registrodelleopposizioni.it     # Registro Pubblico delle Opposizioni
+privacy@truecaller.com                     # usato nella valutazione "broker non verificato" come indirizzo NON verificato
+noreply@github.com                         # committer dei commit creati da GitHub

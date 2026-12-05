@@ -1,0 +1,38 @@
+name: Controllo mensile dei link
+
+on:
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linkcheck:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Controlla i link del catalogo
+        id: check
+        continue-on-error: true
+        run: python3 .github/scripts/check_links.py --out linkcheck.md
+      - name: Apri o aggiorna una issue se ci sono link rotti
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          titolo="Catalogo: link rotti ($(date -u +%Y-%m))"
+          gh label create linkcheck --color D93F0B --description "Controllo automatico dei link" 2>/dev/null || true
+          esistente=$(gh issue list --label linkcheck --state open --json number --jq '.[0].number')
+          if [ -n "$esistente" ]; then
+            gh issue comment "$esistente" --body-file linkcheck.md
+          else
+            gh issue create --title "$titolo" --label linkcheck --body-file linkcheck.md
+          fi

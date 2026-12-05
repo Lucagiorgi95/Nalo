@@ -1,0 +1,16 @@
+Nalo
+Copyright 2026 Lucagiorgi95 and Nalo contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Nalo is an independent project. It is not affiliated with, endorsed by or
+sponsored by Anthropic, Incogni or any data broker listed in
+its catalog. Product and company names are used only to identify the
+controllers to which data subject requests are addressed.
+
+The broker catalog (plugins/nalo/skills/nalo/data/catalogo.json) was compiled
+from the controllers' own public privacy notices, linked in each entry's
+"fonte_ufficiale" field. No third-party broker lists were copied.
+
+The legal templates quote or paraphrase Regulation (EU) 2016/679 (GDPR) and the
+UK GDPR. They are not legal advice.
