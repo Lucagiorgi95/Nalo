@@ -17,6 +17,13 @@ class SchemaTest(unittest.TestCase):
     def test_fixture_valida(self):
         self.assertEqual(catalog.validate_catalog(fixture(), OGGI), [])
 
+    def test_ultima_verifica_futura(self):
+        data = fixture()
+        data["broker"][0]["ultima_verifica"] = "2026-06-02"  # domani: fuso orario, ammessa
+        self.assertEqual(catalog.validate_catalog(data, OGGI), [])
+        data["broker"][0]["ultima_verifica"] = "2026-06-03"
+        self.assertTrue(any("futuro" in e for e in catalog.validate_catalog(data, OGGI)))
+
     def test_catalogo_reale_valido(self):
         data = json.loads(catalog.CATALOG_PATH.read_text(encoding="utf-8"))
         self.assertEqual(catalog.validate_catalog(data), [])

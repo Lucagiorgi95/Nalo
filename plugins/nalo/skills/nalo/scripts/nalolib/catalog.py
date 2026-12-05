@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -100,7 +100,8 @@ def validate_catalog(data: Any, oggi: date | None = None) -> list[str]:
         except ValueError:
             errors.append(f"{where}: ultima_verifica non è una data valida")
             continue
-        if verifica > oggi:
+        # un giorno di tolleranza: la data di verifica è in ora locale, la CI gira in UTC
+        if verifica > oggi + timedelta(days=1):
             errors.append(f"{where}: ultima_verifica nel futuro")
         if "nome" not in b["dati_richiesti"]:
             errors.append(f"{where}: dati_richiesti deve includere 'nome'")
