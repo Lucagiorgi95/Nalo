@@ -1,0 +1,14 @@
+Subject: Reminder - GDPR request of $data_richiesta unanswered - ref. $riferimento
+
+Dear $broker_nome,
+
+On $data_richiesta I sent you a request under Regulation (EU) 2016/679 (GDPR), reference $riferimento. The response period under Article 12(3) expired on $scadenza without an adequate reply.
+
+Please act on my request within $giorni_sollecito days. Otherwise I will lodge a complaint with the competent supervisory authority (Article 77).
+
+Data to locate me in your records:
+$identificativi
+
+Kind regards,
+$nome
+$data

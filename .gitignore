@@ -1,6 +1,7 @@
 # Archivio locale e dati personali: non devono mai finire nel repo
 .nalo/
 *.eml
+!tests/fixtures/*.eml
 *.db
 *.db-journal
 *.sqlite

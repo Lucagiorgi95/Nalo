@@ -1,0 +1,16 @@
+Oggetto: Opposizione al trattamento dei dati personali (art. 21 GDPR) - rif. $riferimento
+
+Spettabile $broker_nome,
+
+ai sensi dell'art. 21 del Regolamento (UE) 2016/679 (GDPR) mi oppongo al trattamento dei miei dati personali per finalità di marketing diretto, profilazione compresa (art. 21, parr. 2 e 3), e al trattamento fondato sul legittimo interesse (art. 21, par. 1).
+
+Vi chiedo inoltre di confermarmi per iscritto la cessazione del trattamento e di comunicarla ai destinatari a cui avete trasmesso i miei dati (art. 19).
+
+Dati per individuarmi nei vostri archivi:
+$identificativi
+
+Vi chiedo una risposta entro un mese dal ricevimento (art. 12, par. 3).
+
+Cordiali saluti,
+$nome
+$data

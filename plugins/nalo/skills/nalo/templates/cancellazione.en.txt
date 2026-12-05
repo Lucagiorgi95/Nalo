@@ -1,0 +1,21 @@
+Subject: Erasure request and objection (GDPR Articles 17 and 21) - ref. $riferimento
+
+Dear $broker_nome,
+
+Under Regulation (EU) 2016/679 (GDPR) and, where applicable, the UK GDPR, I request that you:
+
+1. erase without undue delay all personal data concerning me (Article 17);
+2. treat this message also as an objection to any processing based on legitimate interests and, in any case, to processing for direct marketing (Article 21);
+3. communicate the erasure to every recipient to whom my data were disclosed, and tell me who they are (Article 19);
+4. tell me the source from which you obtained my data (Article 15(1)(g)).
+
+Data to locate me in your records:
+$identificativi
+
+Please reply within one month of receipt (Article 12(3)). If you believe you must retain some data, please tell me which data and on what legal basis.
+
+I am not attaching any identity document: the data above are sufficient to identify me. If you have reasonable doubts about my identity (Article 12(6)), please tell me the minimum information you need.
+
+Kind regards,
+$nome
+$data

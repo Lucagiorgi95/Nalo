@@ -1,0 +1,21 @@
+Oggetto: Richiesta di cancellazione e opposizione (artt. 17 e 21 GDPR) - rif. $riferimento
+
+Spettabile $broker_nome,
+
+ai sensi del Regolamento (UE) 2016/679 (GDPR) vi chiedo:
+
+1. di cancellare senza ingiustificato ritardo tutti i dati personali che mi riguardano (art. 17);
+2. di considerare questa comunicazione anche come opposizione al trattamento basato sul legittimo interesse e, in ogni caso, al trattamento per finalità di marketing diretto (art. 21);
+3. di comunicare la cancellazione ai destinatari a cui avete trasmesso i miei dati e di indicarmi chi sono (art. 19);
+4. di indicarmi la fonte da cui avete ottenuto i miei dati (art. 15, par. 1, lett. g).
+
+Dati per individuarmi nei vostri archivi:
+$identificativi
+
+Vi chiedo una risposta entro un mese dal ricevimento (art. 12, par. 3). Se ritenete di dover conservare alcuni dati, indicatemi quali e su quale base giuridica.
+
+Non allego documenti d'identità: i dati indicati bastano a individuarmi. Se aveste dubbi ragionevoli sulla mia identità (art. 12, par. 6), indicatemi le informazioni minime necessarie.
+
+Cordiali saluti,
+$nome
+$data

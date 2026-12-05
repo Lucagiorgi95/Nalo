@@ -1,0 +1,20 @@
+Oggetto: Richiesta di accesso ai dati personali (art. 15 GDPR) - rif. $riferimento
+
+Spettabile $broker_nome,
+
+ai sensi dell'art. 15 del Regolamento (UE) 2016/679 (GDPR) vi chiedo di confermarmi se trattate dati personali che mi riguardano e, in caso affermativo, di fornirmene copia insieme a:
+
+- finalità del trattamento e categorie di dati;
+- destinatari o categorie di destinatari a cui sono stati comunicati;
+- periodo di conservazione previsto;
+- fonte da cui avete ottenuto i dati (art. 15, par. 1, lett. g);
+- eventuale esistenza di processi decisionali automatizzati o profilazione.
+
+Dati per individuarmi nei vostri archivi:
+$identificativi
+
+Vi chiedo una risposta entro un mese dal ricevimento (art. 12, par. 3).
+
+Cordiali saluti,
+$nome
+$data

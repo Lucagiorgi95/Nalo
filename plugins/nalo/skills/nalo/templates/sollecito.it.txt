@@ -1,0 +1,14 @@
+Oggetto: Sollecito - richiesta GDPR del $data_richiesta senza risposta - rif. $riferimento
+
+Spettabile $broker_nome,
+
+il $data_richiesta vi ho inviato una richiesta ai sensi del Regolamento (UE) 2016/679 (GDPR), riferimento $riferimento. Il termine di risposta previsto dall'art. 12, par. 3 è scaduto il $scadenza senza un riscontro adeguato.
+
+Vi chiedo di dare seguito alla richiesta entro $giorni_sollecito giorni. In mancanza di riscontro presenterò reclamo all'autorità di controllo competente (art. 77).
+
+Dati per individuarmi nei vostri archivi:
+$identificativi
+
+Cordiali saluti,
+$nome
+$data
