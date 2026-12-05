@@ -1,0 +1,13 @@
+{
+  "name": "nalo",
+  "version": "0.1.0",
+  "description": "Cancella i tuoi dati personali da data broker, siti di ricerca persone e aziende di marketing usando i diritti GDPR. Tutto in locale, nessun server, nessuna telemetria.",
+  "author": {
+    "name": "Lucagiorgi95",
+    "url": "https://github.com/Lucagiorgi95"
+  },
+  "homepage": "https://github.com/Lucagiorgi95/Nalo",
+  "repository": "https://github.com/Lucagiorgi95/Nalo",
+  "license": "Apache-2.0",
+  "keywords": ["privacy", "gdpr", "data-broker", "opt-out", "erasure", "diritto-all-oblio"]
+}

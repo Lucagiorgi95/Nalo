@@ -1,0 +1,27 @@
+# Archivio locale e dati personali: non devono mai finire nel repo
+.nalo/
+*.eml
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Risultati delle valutazioni
+plugins/nalo/evals/results/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code: impostazioni locali
+.claude/settings.local.json

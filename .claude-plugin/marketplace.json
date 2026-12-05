@@ -1,0 +1,17 @@
+{
+  "name": "nalo",
+  "description": "Nalo: cancellazione dei propri dati personali da data broker e siti di ricerca persone (GDPR), da terminale.",
+  "owner": {
+    "name": "Lucagiorgi95",
+    "url": "https://github.com/Lucagiorgi95"
+  },
+  "plugins": [
+    {
+      "name": "nalo",
+      "source": "./plugins/nalo",
+      "description": "Richieste GDPR di accesso, cancellazione e opposizione verso data broker, con tracciamento locale, solleciti e reclamo al Garante.",
+      "category": "privacy",
+      "tags": ["privacy", "gdpr", "data-broker", "opt-out", "diritto-all-oblio"]
+    }
+  ]
+}
