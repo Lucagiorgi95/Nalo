@@ -5,7 +5,7 @@ Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/); vers
 ## [Non rilasciato]
 
 ### Modificato
-- Catalogo: verificati nel browser Truecaller, Infobel, 192.com, People Data Labs, LexisNexis Risk Solutions UK, TransUnion UK, 11880 e Das Telefonbuch (38 voci verificate su 43). Rimossa Páginas Blancas: il dominio non risolve più.
+- Catalogo: verificati nel browser Truecaller, Infobel, 192.com, People Data Labs, LexisNexis Risk Solutions UK, TransUnion UK, 11880 e Das Telefonbuch; Deutsche Post Direkt dal PDF ufficiale (39 voci verificate su 43). Rimossa Páginas Blancas: il dominio non risolve più.
 
 ## [0.1.0] - 2026-12-06
 

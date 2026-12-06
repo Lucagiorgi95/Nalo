@@ -769,15 +769,20 @@
       "paese": "DE",
       "categoria": "marketing",
       "tipo_ricontrollo": "broker",
-      "canale": "manuale",
-      "contatto": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
+      "canale": "email",
+      "contatto": "datenschutz@postdirekt.de",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "indirizzo"
       ],
-      "fonte_ufficiale": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
+      "fonte_ufficiale": "https://www.deutschepost.de/dam/jcr:d2c20ba5-1b40-45c3-ab68-5ab2373b4119/dp-ddp-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
       "ultima_verifica": "2026-12-06",
-      "verificato": false,
-      "note": "Verifica nel browser il 2026-12-06: le informazioni sulla Adressvermietung sono in un PDF sul sito ufficiale, non leggibile dal browser automatico. Da verificare a mano."
+      "verificato": true,
+      "note": "Informativa DSGVO per Adressvermietung e Adressabgleich (PDF sul sito ufficiale, sezioni 1, 7 e 8): stesso indirizzo per il DPO; posta a Deutsche Post Direkt GmbH, Junkersring 57, 53844 Troisdorf. Recepisce ogni trimestre la Robinson-Liste del DDV.",
+      "altri_domini": [
+        "postdirekt.de"
+      ],
+      "limitazioni": "Per il titolare opposizione al marketing (art. 21(3)) e cancellazione si escludono: l'opposizione si rispetta tenendo l'indirizzo in una lista di blocco, mentre dopo la cancellazione i dati possono essere raccolti di nuovo e riusati per pubblicità. Usa il tipo di richiesta 'opposizione', non 'cancellazione'."
     },
     {
       "id": "dnb-italia",
