@@ -35,7 +35,7 @@ Poi apri Claude Code e scrivi, per esempio: *"Voglio togliere i miei dati dai si
 - **Risposte** (`inbox`): analisi delle email dei broker come dati non fidati. Segnala link e mittenti su domini estranei al catalogo, richieste di documenti e testi rivolti all'assistente. IMAP opzionale, in sola lettura.
 - **Solleciti e reclami**: a termine scaduto prepara il sollecito, poi una bozza di reclamo al Garante con cronologia e allegati. Il reclamo lo presenti tu.
 - **Ricontrolli**: dopo 60 giorni per i siti di ricerca persone e 90 per gli altri broker, verifica se i dati sono ricomparsi. Non reinvia la stessa richiesta: richieste ripetute senza motivo possono essere considerate eccessive (art. 12(5)).
-- **Catalogo** di 43 broker, di cui 39 verificati su fonte ufficiale (vedi [copertura](plugins/nalo/skills/nalo/references/catalogo.md)). Puoi aggiungere siti tuoi (`add`), sempre con fonte ufficiale.
+- **Catalogo** di 43 broker, di cui 40 verificati su fonte ufficiale (vedi [copertura](plugins/nalo/skills/nalo/references/catalogo.md)). Puoi aggiungere siti tuoi (`add`), sempre con fonte ufficiale.
 - **Export e cancellazione** dell'archivio locale (`export`, `wipe`).
 
 ## Cosa non fa
@@ -54,7 +54,7 @@ Esistono servizi in abbonamento che fanno un lavoro simile in modo automatico. I
 | | Servizi in abbonamento | Nalo |
 |---|---|---|
 | Costo | Abbonamento annuale | Gratis; paghi solo l'uso di Claude Code |
-| Copertura | Centinaia di broker | 43 voci, 39 verificate, soprattutto IT, UE e UK |
+| Copertura | Centinaia di broker | 43 voci, 40 verificate, soprattutto IT, UE e UK |
 | Fatica | Quasi nulla, delegano tutto | Rileggi e confermi ogni lotto, compili tu i moduli web |
 | Chi invia | Il servizio, a nome tuo, con una delega | Tu, dal tuo indirizzo |
 | Dove stanno i dati | Sui server del servizio | Solo sul tuo computer (`~/.nalo`) |

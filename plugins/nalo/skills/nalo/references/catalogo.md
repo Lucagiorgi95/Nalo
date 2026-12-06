@@ -2,9 +2,9 @@
 
 > File generato da `nalo.py catalogo copertura`: non modificarlo a mano.
 
-Voci totali: 43. Verificate e utilizzabili: 39. Non verificate (invio bloccato): 4.
+Voci totali: 43. Verificate e utilizzabili: 40. Non verificate (invio bloccato): 3.
 
-Verificate per paese del titolare: BE 1, DE 7, FR 2, GB 8, IE 1, IT 9, SE 1, US 8, ZZ 2 (ZZ = paese non indicato dal titolare).
+Verificate per paese del titolare: BE 1, DE 7, FR 2, GB 8, IE 1, IT 10, SE 1, US 8, ZZ 2 (ZZ = paese non indicato dal titolare).
 
 Una voce è verificata solo se il contatto compare alla lettera sulla fonte ufficiale indicata.
 Canale `form` o `manuale`: Nalo prepara una checklist, l'invio lo fai tu.
@@ -39,6 +39,7 @@ Canale `form` o `manuale`: Nalo prepara una checklist, l'invio lo fai tu.
 | `experian-italia` | Experian Italia S.p.A. | IT | credito | email | broker | 2026-12-05 | verificata |
 | `paginebianche` | Italiaonline S.p.A. (PagineBianche) | IT | elenchi_telefonici | email | ricerca_persone | 2026-12-06 | verificata |
 | `reportaziende` | Media Asset S.p.A. (ReportAziende.it) | IT | informazioni_commerciali | email | broker | 2026-12-06 | verificata |
+| `ufficiocamerale` | Openapi S.p.A. (Ufficiocamerale.it) | IT | informazioni_commerciali | email | broker | 2026-12-06 | verificata |
 | `truecaller` | True Software Scandinavia AB (Truecaller) | SE | identificazione_chiamate | email | ricerca_persone | 2026-12-06 | verificata |
 | `apollo` | ZenLeads, Inc. d/b/a Apollo.io | US | contatti_professionali | email | broker | 2026-12-05 | verificata |
 | `clearbit` | HubSpot, Inc. (Clearbit) | US | contatti_professionali | form | broker | 2026-12-05 | verificata |
@@ -51,7 +52,6 @@ Canale `form` o `manuale`: Nalo prepara una checklist, l'invio lo fai tu.
 | `pipl` | Pipl, Inc. | ZZ | ricerca_persone | email | ricerca_persone | 2026-12-05 | verificata |
 | `syncme` | Sync.Me Solutions Inc | ZZ | identificazione_chiamate | email | ricerca_persone | 2026-12-05 | verificata |
 | `dnb-italia` | Dun & Bradstreet Italia | IT | informazioni_commerciali | manuale | broker | 2026-12-06 | **da verificare** |
-| `ufficiocamerale` | Ufficiocamerale.it | IT | informazioni_commerciali | manuale | broker | 2026-12-06 | **da verificare** |
 | `kompass` | Kompass International | ZZ | contatti_professionali | manuale | broker | 2026-12-06 | **da verificare** |
 | `webmii` | Webmii | ZZ | ricerca_persone | manuale | ricerca_persone | 2026-12-06 | **da verificare** |
 
@@ -60,4 +60,3 @@ Canale `form` o `manuale`: Nalo prepara una checklist, l'invio lo fai tu.
 - `webmii`: Verifica nel browser il 2026-12-06: il sito ha solo una pagina 'About' (aggrega risultati da altri siti) e non indica titolare né contatto privacy. Chiedi la rimozione ai siti di origine mostrati nei risultati.
 - `kompass`: Verifica nel browser il 2026-12-06: la pagina privacy reindirizza a una 404 o non si carica. Da verificare a mano.
 - `dnb-italia`: Verifica nel browser il 2026-12-06: non trovata un'informativa per l'Italia su dnb.com (pagine 404). Da verificare a mano.
-- `ufficiocamerale`: Verifica nel browser il 2026-12-06: il sito richiede una verifica Cloudflare manuale. Da verificare a mano.

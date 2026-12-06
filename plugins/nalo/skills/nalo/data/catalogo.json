@@ -847,20 +847,25 @@
     },
     {
       "id": "ufficiocamerale",
-      "nome": "Ufficiocamerale.it",
+      "nome": "Openapi S.p.A. (Ufficiocamerale.it)",
       "dominio": "ufficiocamerale.it",
       "paese": "IT",
       "categoria": "informazioni_commerciali",
       "tipo_ricontrollo": "broker",
-      "canale": "manuale",
-      "contatto": "https://www.ufficiocamerale.it/",
+      "canale": "email",
+      "contatto": "privacy@openapi.com",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "email",
+        "url_esposizione"
       ],
-      "fonte_ufficiale": "https://www.ufficiocamerale.it/",
+      "fonte_ufficiale": "https://privacy.openapi.com/?domain=ufficiocamerale.it",
       "ultima_verifica": "2026-12-06",
-      "verificato": false,
-      "note": "Verifica nel browser il 2026-12-06: il sito richiede una verifica Cloudflare manuale. Da verificare a mano."
+      "verificato": true,
+      "note": "Privacy policy di ufficiocamerale.it (link nel footer del sito): titolare Openapi SpA, Viale Filippo Tommaso Marinetti 221, 00143 Roma. Per i dati delle imprese pubblicati c'è un'informativa separata: https://openapi.com/documenti/privacy_openapi_2021_info_commerciali.pdf. Il sito richiede una verifica Cloudflare da completare a mano.",
+      "altri_domini": [
+        "openapi.com"
+      ]
     }
   ]
 }

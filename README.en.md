@@ -35,7 +35,7 @@ Then open Claude Code and say, for example: *"I want to remove my data from data
 - **Replies** (`inbox`): broker emails are treated as untrusted data. Nalo flags links and senders on domains outside the catalog, requests for ID documents and text addressed to the assistant. IMAP is optional and read-only.
 - **Reminders and complaints**: when a deadline passes it drafts a reminder, then a complaint to the Italian Data Protection Authority with timeline and attachments. You file the complaint yourself.
 - **Re-checks**: after 60 days for people-search sites and 90 for other brokers, it checks whether your data reappeared. It does not resend the same request, because repeated requests without reason can be considered excessive (Art. 12(5)).
-- **Catalog** of 43 brokers, 39 verified against an official source (see [coverage](plugins/nalo/skills/nalo/references/catalogo.md)). You can add your own sites (`add`), always with an official source.
+- **Catalog** of 43 brokers, 40 verified against an official source (see [coverage](plugins/nalo/skills/nalo/references/catalogo.md)). You can add your own sites (`add`), always with an official source.
 - **Export and deletion** of the local archive (`export`, `wipe`).
 
 ## What it does not do
@@ -54,7 +54,7 @@ Subscription services do similar work automatically. Incogni, for example, state
 | | Subscription services | Nalo |
 |---|---|---|
 | Cost | Yearly subscription | Free; you only pay for your Claude Code usage |
-| Coverage | Hundreds of brokers | 43 entries, 39 verified, mostly IT, EU and UK |
+| Coverage | Hundreds of brokers | 43 entries, 40 verified, mostly IT, EU and UK |
 | Effort | Almost none, fully delegated | You review and confirm each batch and fill in web forms yourself |
 | Who sends | The service, on your behalf, with an authorization | You, from your own address |
 | Where your data lives | On the service's servers | Only on your computer (`~/.nalo`) |
