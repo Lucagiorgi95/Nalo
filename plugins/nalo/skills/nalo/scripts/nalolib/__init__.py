@@ -1,6 +1,6 @@
 """Libreria interna della CLI di Nalo."""
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 
 class NaloError(Exception):

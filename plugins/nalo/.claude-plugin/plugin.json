@@ -1,6 +1,6 @@
 {
   "name": "nalo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Cancella i tuoi dati personali da data broker, siti di ricerca persone e aziende di marketing usando i diritti GDPR. Tutto in locale, nessun server, nessuna telemetria.",
   "author": {
     "name": "Lucagiorgi95",
