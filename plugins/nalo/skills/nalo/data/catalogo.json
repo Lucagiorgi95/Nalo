@@ -613,20 +613,22 @@
     },
     {
       "id": "truecaller",
-      "nome": "Truecaller",
+      "nome": "True Software Scandinavia AB (Truecaller)",
       "dominio": "truecaller.com",
-      "paese": "ZZ",
+      "paese": "SE",
       "categoria": "identificazione_chiamate",
       "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://www.truecaller.com/privacy-policy",
+      "canale": "email",
+      "contatto": "dpo.eu@truecaller.com",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "telefono"
       ],
-      "fonte_ufficiale": "https://www.truecaller.com/privacy-policy",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: lo strumento di lettura non può aprire il sito. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://www.truecaller.com/privacy-policy-eu",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Informativa per UE, SEE, Svizzera e Regno Unito, sezione 14: contatto del DPO. Posta: Data Protection Officer, True Software Scandinavia AB, Mäster Samuelsgatan 56, 111 21 Stockholm. Il telefono serve per individuare il numero.",
+      "limitazioni": "Il titolare dichiara che il database di ricerca è coperto da un certificato di pubblicazione svedese (utgivningsbevis), che esenta dal GDPR certi trattamenti legati alla libertà di espressione. Oltre alla richiesta, usa la rimozione del numero dalla ricerca: https://www.truecaller.com/unlisting"
     },
     {
       "id": "webmii",
@@ -641,77 +643,85 @@
         "nome"
       ],
       "fonte_ufficiale": "https://www.webmii.com/privacy",
-      "ultima_verifica": "2026-12-05",
+      "ultima_verifica": "2026-12-06",
       "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: connessione interrotta. Da verificare a mano sulla fonte ufficiale."
+      "note": "Verifica nel browser il 2026-12-06: il sito ha solo una pagina 'About' (aggrega risultati da altri siti) e non indica titolare né contatto privacy. Chiedi la rimozione ai siti di origine mostrati nei risultati."
     },
     {
       "id": "infobel",
-      "nome": "Infobel",
+      "nome": "INFOBEL SA",
       "dominio": "infobel.com",
-      "paese": "ZZ",
+      "paese": "BE",
       "categoria": "elenchi_telefonici",
       "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://www.infobel.com/en/privacy",
+      "canale": "form",
+      "contatto": "https://dpo.infobel.com/",
       "dati_richiesti": [
         "nome"
       ],
-      "fonte_ufficiale": "https://www.infobel.com/en/privacy",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://www.infobel.com/Landing/PersonalDataProtection",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Modulo 'Contact DPO' indicato nella privacy policy, sezione 7; in alternativa lettera a DPO – INFOBEL SA, Avenue Louise 231, 1050 Bruxelles. Il titolare chiede copia di un documento d'identità: oscura i campi non necessari e aggiungi una filigrana con data e destinatario."
     },
     {
       "id": "192com",
-      "nome": "192.com",
+      "nome": "192.com Ltd",
       "dominio": "192.com",
       "paese": "GB",
       "categoria": "ricerca_persone",
       "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://www.192.com/privacy/",
+      "canale": "email",
+      "contatto": "feedback@192.com",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "citta",
+        "indirizzo",
+        "url_esposizione"
       ],
-      "fonte_ufficiale": "https://www.192.com/privacy/",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://www.192.com/misc/privacy-policy/",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Privacy Notice, sezioni 2 e 5: rimozione gratuita, di solito entro 2 giorni lavorativi; il record entra in una lista di soppressione. In alternativa il modulo https://www.192.com/help/contact/. Non servono dati sanitari o motivazioni.",
+      "limitazioni": "Insolvenze, county court judgment e dati del Land Registry non vengono rimossi: 192.com li mostra come sono alla fonte. Vanno corretti o rimossi presso l'ente di origine."
     },
     {
       "id": "peopledatalabs",
-      "nome": "People Data Labs",
+      "nome": "People Data Labs, Inc.",
       "dominio": "peopledatalabs.com",
-      "paese": "ZZ",
+      "paese": "US",
       "categoria": "contatti_professionali",
       "tipo_ricontrollo": "broker",
-      "canale": "manuale",
-      "contatto": "https://privacy.peopledatalabs.com/",
+      "canale": "email",
+      "contatto": "privacy@peopledatalabs.com",
       "dati_richiesti": [
         "nome"
       ],
-      "fonte_ufficiale": "https://privacy.peopledatalabs.com/",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: pagina che richiede JavaScript. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://privacy.peopledatalabs.com/policies?name=gdpr-uk-gdpr-article-14-notice",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Informativa art. 14 GDPR/UK GDPR, sezione Contact Us. DPO: dpo@peopledatalabs.com. Rappresentanti UE e UK: Bird & Bird. Conservano un hash dell'email in una lista di soppressione per non reinserire i dati."
     },
     {
       "id": "lexisnexis-risk-uk",
-      "nome": "LexisNexis Risk Solutions UK",
-      "dominio": "lexisnexis.co.uk",
+      "nome": "LexisNexis Risk Solutions (UK)",
+      "dominio": "lexisnexisrisk.com",
       "paese": "GB",
       "categoria": "informazioni_commerciali",
       "tipo_ricontrollo": "broker",
-      "canale": "manuale",
-      "contatto": "https://www.lexisnexis.co.uk/privacy",
+      "canale": "form",
+      "contatto": "https://reedelsevierinc3.my.site.com/webform/s/",
       "dati_richiesti": [
         "nome"
       ],
-      "fonte_ufficiale": "https://www.lexisnexis.co.uk/privacy",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: redirect verso pagina non leggibile. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://lexisnexisrisk.com/en/processing-notices/business-faq",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Il modulo è sul portale Salesforce di RELX (gruppo di LexisNexis), linkato dalla pagina ufficiale 'FAQ for UK Consumers – Business Services'. Il titolare chiede una prova d'identità. DPO: Global Reach, Dunleavy Drive, Cardiff CF11 0SN.",
+      "altri_domini": [
+        "reedelsevierinc3.my.site.com"
+      ],
+      "limitazioni": "Dati usati per verifica dell'identità, antiriciclaggio e antifrode: la cancellazione può essere limitata. Proponi accesso (art. 15) e opposizione; per i dati inesatti, rettifica."
     },
     {
       "id": "kompass",
@@ -726,26 +736,31 @@
         "nome"
       ],
       "fonte_ufficiale": "https://www.kompass.com/privacy-policy/",
-      "ultima_verifica": "2026-12-05",
+      "ultima_verifica": "2026-12-06",
       "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "note": "Verifica nel browser il 2026-12-06: la pagina privacy reindirizza a una 404 o non si carica. Da verificare a mano."
     },
     {
       "id": "transunion-uk",
-      "nome": "TransUnion International UK",
+      "nome": "TransUnion International Europe Limited / TransUnion International UK Limited",
       "dominio": "transunion.co.uk",
       "paese": "GB",
-      "categoria": "credito",
+      "categoria": "marketing",
       "tipo_ricontrollo": "broker",
-      "canale": "manuale",
-      "contatto": "https://www.transunion.co.uk/privacy-policy",
+      "canale": "email",
+      "contatto": "ukconsumer@transunion.com",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "indirizzo"
       ],
-      "fonte_ufficiale": "https://www.transunion.co.uk/privacy-policy",
-      "ultima_verifica": "2026-12-05",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "fonte_ufficiale": "https://www.transunion.co.uk/legal/privacy-centre/pc-marketing-services",
+      "ultima_verifica": "2026-12-06",
+      "verificato": true,
+      "note": "Marketing Services Privacy Notice: opposizione al marketing diretto e altri diritti all'indirizzo indicato. Per uscire anche dal registro elettorale aperto: sito del governo britannico.",
+      "altri_domini": [
+        "transunion.com"
+      ],
+      "limitazioni": "Vale per i servizi di marketing (indirizzi dal registro elettorale aperto, CAMEO). I dati della centrale rischi non si cancellano su richiesta: per quelli vedi la CRAIN sul Privacy Centre."
     },
     {
       "id": "deutsche-post-direkt",
@@ -760,9 +775,9 @@
         "nome"
       ],
       "fonte_ufficiale": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
-      "ultima_verifica": "2026-12-05",
+      "ultima_verifica": "2026-12-06",
       "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: la pagina non indica né titolare né canale; dettagli in PDF non letti. Da verificare a mano sulla fonte ufficiale."
+      "note": "Verifica nel browser il 2026-12-06: le informazioni sulla Adressvermietung sono in un PDF sul sito ufficiale, non leggibile dal browser automatico. Da verificare a mano."
     },
     {
       "id": "dnb-italia",
@@ -777,9 +792,9 @@
         "nome"
       ],
       "fonte_ufficiale": "https://www.dnb.com/",
-      "ultima_verifica": "2026-12-05",
+      "ultima_verifica": "2026-12-06",
       "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-05: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "note": "Verifica nel browser il 2026-12-06: non trovata un'informativa per l'Italia su dnb.com (pagine 404). Da verificare a mano."
     },
     {
       "id": "11880",
@@ -788,49 +803,42 @@
       "paese": "DE",
       "categoria": "elenchi_telefonici",
       "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://unternehmen.11880.com/datenschutz",
+      "canale": "email",
+      "contatto": "datenschutz.internet-services@11880.com",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "citta",
+        "telefono",
+        "url_esposizione"
       ],
       "fonte_ufficiale": "https://unternehmen.11880.com/datenschutz",
       "ultima_verifica": "2026-12-06",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-06: indirizzi email offuscati nella pagina. Da verificare a mano sulla fonte ufficiale."
+      "verificato": true,
+      "note": "Datenschutzerklärung der 11880.com Gruppe, sezione 1: titolare 11880 Internet Services AG, Baumstraße 23, 45128 Essen. DPO: bdsb@11880.com. Le voci dell'elenco arrivano da Deutsche Telekom (§ 47 TKG): per uscire da tutti gli elenchi rivolgiti anche al tuo operatore telefonico."
     },
     {
       "id": "dastelefonbuch",
-      "nome": "Das Telefonbuch",
+      "nome": "pdm solutions GmbH / DTM Deutsche Tele Medien GmbH (Das Telefonbuch)",
       "dominio": "dastelefonbuch.de",
       "paese": "DE",
       "categoria": "elenchi_telefonici",
       "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://www.dastelefonbuch.de/",
+      "canale": "email",
+      "contatto": "datenschutz@dtme.de",
       "dati_richiesti": [
-        "nome"
+        "nome",
+        "citta",
+        "telefono",
+        "url_esposizione"
       ],
-      "fonte_ufficiale": "https://www.dastelefonbuch.de/",
+      "fonte_ufficiale": "https://www.dastelefonbuch.de/Datenschutz",
       "ultima_verifica": "2026-12-06",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-06: HTTP 403. Da verificare a mano sulla fonte ufficiale."
-    },
-    {
-      "id": "paginasblancas",
-      "nome": "Páginas Blancas",
-      "dominio": "paginasblancas.es",
-      "paese": "ES",
-      "categoria": "elenchi_telefonici",
-      "tipo_ricontrollo": "ricerca_persone",
-      "canale": "manuale",
-      "contatto": "https://www.paginasblancas.es/",
-      "dati_richiesti": [
-        "nome"
-      ],
-      "fonte_ufficiale": "https://www.paginasblancas.es/",
-      "ultima_verifica": "2026-12-06",
-      "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-06: errore DNS. Da verificare a mano sulla fonte ufficiale."
+      "verificato": true,
+      "note": "Datenschutzerklärung, sezioni 1-4: per le voci pubblicate sul portale scrivere a datenschutz@dtme.de; DPO: datenschutzbeauftragter@dastelefonbuch-marketing.de; modifica o cancellazione della voce: https://www.dtme.de/ihr-eintrag/ihr-privater-eintrag/. Per opporsi a tutti gli elenchi telefonici rivolgiti al tuo operatore.",
+      "altri_domini": [
+        "dtme.de",
+        "dastelefonbuch-marketing.de"
+      ]
     },
     {
       "id": "ufficiocamerale",
@@ -847,7 +855,7 @@
       "fonte_ufficiale": "https://www.ufficiocamerale.it/",
       "ultima_verifica": "2026-12-06",
       "verificato": false,
-      "note": "Verifica automatica non riuscita il 2026-12-06: HTTP 403. Da verificare a mano sulla fonte ufficiale."
+      "note": "Verifica nel browser il 2026-12-06: il sito richiede una verifica Cloudflare manuale. Da verificare a mano."
     }
   ]
 }
